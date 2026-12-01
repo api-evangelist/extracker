@@ -1,4 +1,4 @@
-# Extracker
+# Clearstory
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Extracker is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/extracker
+Clearstory, formerly Extracker, provides change order management software for construction teams. The platform helps general contractors, specialty contractors, and owners capture risk, control costs, and streamline approvals through AI‑powered tools, real‑time allowances, and integrated ERP sync. It aims to reduce manual tracking, improve forecasting, and accelerate project closeouts, delivering transparency and efficiency across the construction lifecycle.
+
+**Areas:** Construction · Change Management · Software · AI · Project Management
+
+## Clearstory on APIs.io
+
+Everything profiled for Clearstory is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/extracker/](https://apis.io/providers/extracker/)** — or go straight to one of the APIs or properties below.
+
+### APIs (11)
+
+- [Clearstory Attachments API](https://apis.io/apis/extracker/extracker-attachments-api/) — The Attachments API from Clearstory, for attachments.
+- [Clearstory Change Notifications API](https://apis.io/apis/extracker/extracker-change-notifications-api/) — The Change Notifications API from Clearstory, for change notifications.
+- [Clearstory Change Order Requests API](https://apis.io/apis/extracker/extracker-change-order-requests-api/) — The Change Order Requests API from Clearstory, for change order requests.
+- [Clearstory Companies API](https://apis.io/apis/extracker/extracker-companies-api/) — The Companies API from Clearstory, for companies.
+- [Clearstory Contracts API](https://apis.io/apis/extracker/extracker-contracts-api/) — The Contracts API from Clearstory, for contracts.
+- [Clearstory Customers API](https://apis.io/apis/extracker/extracker-customers-api/) — The Customers API from Clearstory, for customers.
+- [Clearstory Labels API](https://apis.io/apis/extracker/extracker-labels-api/) — The Labels API from Clearstory, for labels.
+- [Clearstory LMEO Rates API](https://apis.io/apis/extracker/extracker-lmeo-rates-api/) — Labor, material, equipment, and other rates.
+- [Clearstory Projects API](https://apis.io/apis/extracker/extracker-projects-api/) — The Projects API from Clearstory, for projects.
+- [Clearstory Reason Categories API](https://apis.io/apis/extracker/extracker-reason-categories-api/) — The Reason Categories API from Clearstory, for reason categories.
+- [Clearstory T&M Tags API](https://apis.io/apis/extracker/extracker-t-m-tags-api/) — The T&M Tags API from Clearstory, for t&m tags.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ChangeNotification](https://apis.io/schemas/extracker/extracker-change-notification/)
+- [ChangeOrderRequest](https://apis.io/schemas/extracker/extracker-change-order-request/)
+- [CreateProjectParams](https://apis.io/schemas/extracker/extracker-create-project-params/)
+- [TMTag](https://apis.io/schemas/extracker/extracker-tmtag/)
+- [TMTagDetail](https://apis.io/schemas/extracker/extracker-tmtag-detail/)
+- [UpdateProjectParams](https://apis.io/schemas/extracker/extracker-update-project-params/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Extracker Context](https://apis.io/jsonld/extracker/extracker-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Clearstory API Rules](https://apis.io/rules/extracker/extracker-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Clearstory Authentication](https://apis.io/security/extracker/extracker-authentication/)
+- [Clearstory Domain Security](https://apis.io/security/extracker/extracker-domain-security/)
+- [Clearstory Trust Center](https://apis.io/security/extracker/extracker-trust-center/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Clearstory Plans Pricing](https://apis.io/plans/extracker/extracker-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.clearstory.build)
+- [Documentation](https://developer.clearstory.build/)
+- [API reference](https://io.clearstory.build/clearstory/docs)
+- [Pricing](https://www.clearstory.build/pricing)
+- [Privacy policy](https://www.clearstory.build/privacy-notice?__hstc=233546881.bc44621a673e0b9619413e3eadfb8953.1698209838657.1707733893329.1707738970979.35&__hssc=233546881.380.1707738970979&__hsfp=1994529184)
+- [Status](https://status.clearstory.build/)
+
+## API Evangelist rating
+
+**Kin Score 53.3** — developing · rubric 0.30.0 · scored 2026-12-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 74.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 35.0 |
+| Access clarity | 46.4 |
+
+**Agent readiness 33.9** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/extracker/](https://apis.io/providers/extracker/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Clearstory: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/extracker/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
